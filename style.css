@@ -1,0 +1,72 @@
+#buttons{
+    margin: 10px;
+
+}
+#green{
+    padding: 10px;
+    background-color: green;
+    border-radius: 10px;
+    width: 100px;
+    color: white;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+#red{
+    padding: 10px;
+    background-color: red;
+    border-radius: 10px;
+    width: 100px;
+    color: white;
+    cursor: pointer;
+    transition: transform 0.3s;
+    }
+
+#pink{
+    padding: 10px;
+    background-color: pink;
+    border-radius: 10px;
+    width: 100px;
+    color: white;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+#random{
+    padding: 10px;
+    background-color: bisque;
+    border-radius: 10px;
+    width: 100px;
+    background-color: transparent                                   ;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+#blue{
+
+    padding: 10px;
+    background-color: bisque;
+    border-radius: 10px;
+    width: 100px;
+    background-color: transparent                                   ;
+    cursor: pointer;
+    transition: transform 0.3s;
+    background-color: blue;
+    color: white;
+
+}
+div.container{
+    text-align: center;
+}
+
+h2{
+    color: black;
+}
+
+body{
+    background-color: white;
+}
+
+.button:hover{
+    transform: scale(0.9);
+}
+
+
